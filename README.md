@@ -1,16 +1,37 @@
-## Hi there 👋
+# Abdourahamane Baldé
 
-<!--
-**Balde01/Balde01** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Software Development | Backend & Web**
 
-Here are some ideas to get you started:
+Computer Science DEC student at Collège O'Sullivan
+de Québec, Canada.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Interested in software architecture, backend
+development, web applications and software quality.
+
+Currently seeking a Winter 2027 internship.
+
+## Technical Skills
+
+- Languages: Java, C#, PHP, Python, JavaScript, SQL
+- Web: React, Angular, HTML, CSS, REST APIs
+- Databases: PostgreSQL, MySQL, SQLite, SQL Server
+- Tools: Git, Docker, GitHub Actions, Linux
+- Software Quality: JUnit, Mockito, UML
+
+## Featured Projects
+
+### [SportDataPlatform](https://github.com/Balde01/SportDataPlatform/tree/develop)
+Backend architecture, authentication, PostgreSQL
+persistence, automated testing and CI.
+
+### [OsullivanMoviesApp](https://github.com/Balde01/OsullivanMoviesApp/tree/develop)
+Android application integrating the TMDB REST API,
+local authentication and unit testing.
+
+### [Last Outpost](https://github.com/Balde01/LastOutpost)
+3D first-person defense game built with C# and Unity,
+using object-oriented and event-driven programming.
+
+## Contact
+
+[LinkedIn](https://www.linkedin.com/in/doura-bald)
